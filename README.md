@@ -97,11 +97,6 @@ C-Level control panel for creating new security roles and provisioning employee 
 For a complete walkthrough of user authentication, role management, document ingestion, and intelligent query routing:
 
 > 🎬 **Watch the walkthrough video**: [videos/36e32bb47b4f6cf28789e56b539f23e0.webm](videos/36e32bb47b4f6cf28789e56b539f23e0.webm)
-
-```html
-<video src="videos/36e32bb47b4f6cf28789e56b539f23e0.webm" controls="controls" width="100%"></video>
-```
-
 ---
 
 ## 🏗️ Architecture
